@@ -124,6 +124,17 @@ Environment variables:
 | `npm run test:booking`| Runs booking CRUD tests (`/booking`) |
 | `npm run test:coverage`| Runs test suite with code coverage analysis |
 | `npm run test:watch` | Runs Jest in interactive watch mode |
+| `npm run audit:prod` | Checks production dependencies for known vulnerabilities |
+| `npm run audit:full` | Checks all dependencies, including development dependencies |
+| `npm run deps:outdated` | Lists dependencies with newer available versions |
+
+---
+
+## 🔒 Dependency Security
+
+Run `npm run audit:prod` periodically and before releases. GitHub Actions also runs this audit after installing dependencies on pushes and pull requests; the workflow fails if production dependencies have known vulnerabilities.
+
+Use `npm run audit:full` to include development dependencies. Use `npm run deps:outdated` to review available dependency updates; neither command automatically changes installed dependencies.
 
 ---
 

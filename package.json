@@ -9,7 +9,10 @@
     "test:auth": "jest tests/auth",
     "test:booking": "jest tests/booking",
     "test:watch": "jest --watch",
-    "test:coverage": "jest --coverage"
+    "test:coverage": "jest --coverage",
+    "audit:prod": "npm audit --omit=dev",
+    "audit:full": "npm audit",
+    "deps:outdated": "npm outdated"
   },
   "keywords": [
     "qa",
